@@ -2,6 +2,10 @@
 
 - See issues [1](https://github.com/Machriam/PlantMonitor/issues/1) and [2](https://github.com/Machriam/PlantMonitor/issues/2)
 
+### Switchable Outlet Setup for fault tolerance
+
+- See isue [93](https://github.com/Machriam/PlantMonitor/issues/93)
+
 ### Wiring Diagram
 
 - Soldering equipment, resistors, npn-transistors and shrink tubing may be required to assemble the connector parts
