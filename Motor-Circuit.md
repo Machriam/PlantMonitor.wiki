@@ -1,6 +1,6 @@
 ### Hardware List
 
-- See #1 and #2
+- See issues [1](https://github.com/Machriam/PlantMonitor/issues/1) and [2](https://github.com/Machriam/PlantMonitor/issues/2)
 
 ### Wiring Diagram
 
