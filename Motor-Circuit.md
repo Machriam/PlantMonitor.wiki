@@ -1,3 +1,7 @@
+### Hardware List
+
+- See #1 and #2
+
 ### Wiring Diagram
 
 - Soldering equipment, resistors, npn-transistors and shrink tubing may be required to assemble the connector parts
