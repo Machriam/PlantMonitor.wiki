@@ -4,7 +4,7 @@
 
 ### Switchable Outlet Setup for fault tolerance
 
-- See isue [93](https://github.com/Machriam/PlantMonitor/issues/93)
+- See issue [93](https://github.com/Machriam/PlantMonitor/issues/93)
 
 ### Wiring Diagram
 
