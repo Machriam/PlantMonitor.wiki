@@ -2,6 +2,15 @@
 
 - See issues [1](https://github.com/Machriam/PlantMonitor/issues/1) and [2](https://github.com/Machriam/PlantMonitor/issues/2)
 
+![MonitorArm](https://github.com/user-attachments/assets/6a9298be-7497-4d52-b2f7-cb156b07c06d)
+
+1. Flir Lepton IR-Camera
+1. Raspberry Pi Camera Module v3
+1. Custom built magnetic mount with swinging arm attached to the ceiling
+1. Stepper Driver and Stepper Motor
+1. Raspberry Pi Zero 2W
+
+
 ### Switchable Outlet Setup for fault tolerance
 
 - See issue [93](https://github.com/Machriam/PlantMonitor/issues/93)
