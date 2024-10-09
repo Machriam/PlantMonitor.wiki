@@ -15,6 +15,10 @@
 
 - See issue [93](https://github.com/Machriam/PlantMonitor/issues/93)
 
+### Adding a temperature Sensor
+
+- See issue [88](https://github.com/Machriam/PlantMonitor/issues/88)
+
 ### Wiring Diagram
 
 - Soldering equipment, resistors, npn-transistors and shrink tubing may be required to assemble the connector parts
