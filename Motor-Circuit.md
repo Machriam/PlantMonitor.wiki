@@ -15,7 +15,7 @@
 
 - See issue [93](https://github.com/Machriam/PlantMonitor/issues/93)
 
-### Adding a temperature Sensor
+### Adding a temperature sensor
 
 - See issue [88](https://github.com/Machriam/PlantMonitor/issues/88)
 
