@@ -10,6 +10,11 @@
 1. Stepper Driver and Stepper Motor
 1. Raspberry Pi Zero 2W
 
+Which sides to connect for Raspberry Pi Camera with CSI Cable Extender:
+
+![image](https://github.com/user-attachments/assets/5353d146-546b-4521-ba21-2791478568d6)
+
+
 
 ### Switchable Outlet Setup for fault tolerance
 
